@@ -454,7 +454,7 @@
           "template": "[{DifficultyName}] mapped by {Creator}",
           "font": 1,
           "text_weight": 400,
-          "text_colour": "#525252"
+          "text_colour": "#FFFFFF7F"
         },
         "Children": []
       },
@@ -479,7 +479,7 @@
           "template": " {StarRating} • CS {CircleSize} • AR {ApproachRate} • OD {Accuracy} • HP {HPDrain} • MPP {MaxPP}",
           "font": 1,
           "text_weight": 700,
-          "text_colour": "#525252"
+          "text_colour": "#FFFFFF7F"
         },
         "Children": []
       },
@@ -504,7 +504,7 @@
           "template": "{RankedStatus}",
           "font": 2,
           "text_weight": 700,
-          "text_colour": "#525252"
+          "text_colour": "#FFFFFF7F"
         },
         "Children": []
       },
@@ -829,7 +829,7 @@
         "Settings": {
           "show_trigger_name": false,
           "flow_duration": 500.0,
-          "accent_colour": "#585858"
+          "accent_colour": "#FFFFFF7F"
         },
         "Children": []
       }
