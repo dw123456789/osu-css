@@ -5,8 +5,8 @@
       {
         "Type": "osu.Game.Skinning.Components.BoxElement, osu.Game, Version=2026.1204.0.0, Culture=neutral, PublicKeyToken=null",
         "Position": {
-          "x": 97.17972,
-          "y": 11.125259
+          "x": 75.466736,
+          "y": 12.267502
         },
         "Rotation": 0.0,
         "Scale": {
@@ -27,8 +27,8 @@
       {
         "Type": "osu.Game.Skinning.Components.BeatmapAttributeText, osu.Game, Version=2026.1204.0.0, Culture=neutral, PublicKeyToken=null",
         "Position": {
-          "x": 103.43701,
-          "y": 12.41684
+          "x": 81.72415,
+          "y": 13.559021
         },
         "Rotation": 0.0,
         "Scale": {

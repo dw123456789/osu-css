@@ -622,6 +622,29 @@
         "UsesFixedAnchor": false,
         "Settings": {},
         "Children": []
+      },
+      {
+        "Type": "osu.Game.Screens.Play.HUD.SkinnableModDisplay, osu.Game, Version=2026.1204.0.0, Culture=neutral, PublicKeyToken=null",
+        "Position": {
+          "x": -9.218536,
+          "y": 120.37932
+        },
+        "Rotation": 0.0,
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "Width": null,
+        "Height": null,
+        "Anchor": 33,
+        "Origin": 33,
+        "UsesFixedAnchor": false,
+        "Settings": {
+          "show_extended_information": true,
+          "expansion_mode_setting": 0,
+          "direction": 0
+        },
+        "Children": []
       }
     ],
     "osu": [
